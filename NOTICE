@@ -1,0 +1,150 @@
+NOTICE
+
+This repository is Michael York's (@MikeysMolecules) portfolio of Grok Bot
+templates, skills, SOPs and tools. The work in this repo is released under the
+MIT License in LICENSE, except where a file names a different license or a
+third party source.
+
+Public credits that must travel with remixes and adaptations are listed below.
+Do not drop a credit line when you remix a bot or copy a skill that carries one.
+
+==============================================================================
+1. Professor G by @mikepat711
+==============================================================================
+Growth Coach and Grok Bot Remix Producer are Grok Bot remixes by
+@MikeysMolecules, built on Professor G by @mikepat711. Keep the credit line
+exactly, and tag remixes #GrokBotRemix, crediting the whole chain in order:
+Professor G by @mikepat711, then the @MikeysMolecules bot, then your remix.
+
+==============================================================================
+2. Fine Print by @DirtyTesLa
+==============================================================================
+Counsel is a remix of Fine Print by @DirtyTesLa. Get permission from the
+original creator before selling a paid version.
+
+==============================================================================
+3. @steipete, SOUL.md voice pattern
+==============================================================================
+The Chief of Staff personality notes were adapted from public SOUL.md style
+rules shared by @steipete.
+
+==============================================================================
+4. Liam Fallen (@liam_fallen), "How to Install Genius Into Grok Bot"
+==============================================================================
+The install-genius skill and the thinker skill set (Buffett, Carnegie,
+Cialdini, Clear, Drucker, Duke, Feynman, Graham, Hormozi, Jobs, Munger, Musk,
+Newport, Norman, Oakley, Ogilvy, Sutherland, Voss) follow the process in Liam
+Fallen's X Article:
+https://x.com/liam_fallen/status/2126352203266863427
+The skills are written in our own words. They do not copy the article's text.
+
+==============================================================================
+5. ericosiu/ai-marketing-skills (Single Grain), MIT License
+==============================================================================
+The humanizer-check skill is adapted from the "Humanizer" expert in
+ericosiu/ai-marketing-skills, built on Wikipedia's "Signs of AI writing", and
+extended with a mechanical slop pass.
+
+Copyright (c) Single Grain / Eric Osiu
+https://github.com/ericosiu/ai-marketing-skills
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+==============================================================================
+6. Elaya, ai-design-skills, MIT License
+==============================================================================
+isu-landing-page-design is adapted from landing-page-design by Elaya
+(https://github.com/elayadesign/ai-design-skills, MIT). Some ideas there came
+from taste-skill by Leon Lin (@LexnLin, https://github.com/Leonxlnx/taste-skill,
+MIT).
+
+isu-design-to-motion is adapted from design-to-motion by Elaya
+(https://github.com/elayadesign/ai-design-skills, MIT). Elaya credits general
+motion rules to emilkowalski/skills, Owl-Listener/designer-skills and
+dylantarre/animation-principles (all MIT).
+
+Copyright (c) 2026 Elaya
+https://github.com/elayadesign/ai-design-skills
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+==============================================================================
+7. ScrapeCreators, social-media-research-skills, MIT License
+==============================================================================
+ad-library-teardown, outlier-post-finder, comment-mining and
+competitor-social-research are adapted from ScrapeCreators
+social-media-research-skills, rewritten to use a paid data catalog instead of
+a ScrapeCreators API key.
+
+Copyright (c) 2026 ScrapeCreators
+https://github.com/ScrapeCreators/social-media-research-skills
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+==============================================================================
+8. Other public credits
+==============================================================================
+- Tobi Donadon (@tobiadonadon_) for landing page structure and the competitor
+  swap / four default looks check, used in isu-landing-page-design and
+  client-site-audit.
+- Mike Scully for a 30 minute AI audit structure used in client-site-audit.
+- @BowTiedBills for a 10 step site structure article used as an internal
+  source in client-site-audit. Client copy never names the source.
+- Noah Igler (@noahiglerSEO) for a phone map check used as an internal source
+  in client-site-audit. Client copy never names the source.
+- @Michael_Fenech_ (Michael | AI + Agents) for the method behind
+  general-online-research and the source credit on agent-email-trap-test:
+  https://x.com/Michael_Fenech_/status/2113338094963343443
+- @OnewKonew for lean run rules recorded in usage-and-efficiency-guard.
+- @larsencc and @irongiantXBT for usage and harness ideas in the bot to bot
+  chatter SOP.
+- @Mahaximus_ for the usage leak list in the anti waste SOP.
+- Andrej Karpathy's wiki pattern, which the second brain inbox follows.
