@@ -10,5 +10,6 @@ Small $0 scripts the bots in this repo actually run. Each one is a gate or a pla
 | [logo_on_product](logo_on_product/logo_on_product.py) | Places a real logo master onto a product photo so it looks printed, using measured geometry and a print model, never an AI redraw. See [HOWTO.md](logo_on_product/HOWTO.md). |
 | [slop-checker](slop-checker/index.html) | Static page that runs the same writing check as slop_check.py in the browser. No server, no network calls, nothing stored. |
 | [imac-local-ai-kit](imac-local-ai-kit/README.md) | Scores leads and sorts inbox snippets with a local model on a Late 2015 iMac, through Ollama. Nothing leaves that machine, and nothing sends, posts or spends. |
+| [site-checkup](site-checkup/) | Free page that checks a web address and runs Google's PageSpeed Insights accessibility scan in the browser, with a link out to PageSpeed if the scan cannot run. |
 
 None of these scripts send, post or spend. They exit non-zero on FAIL.

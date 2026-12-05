@@ -13,7 +13,7 @@ Nothing in this repo posts, sends or spends on your behalf.
 - `bots/` : one folder per bot Michael built or remixed, with a README that covers purpose, how it works, rules and remix credit.
 - `skills/` : generalized skill files you can drop into a Grok Bot skills library.
 - `sops/` : 7 SOP files for a multi bot team (chatter, waste, a local model triage layer, email, outreach, team rules, and visibility).
-- `tools/` : 6 tool folders: a writing check, an art QA gate, a page render gate, a logo-on-product placer, a browser slop checker, and a local model kit.
+- `tools/` : 7 tool folders: a writing check, an art QA gate, a page render gate, a logo-on-product placer, a browser slop checker, and a local model kit.
 - `writing/` : the public build log, Parts 1 to 6, with an index.
 - `LICENSE` (MIT) and `NOTICE` (third party credits and MIT notices that must travel with adaptations).
 

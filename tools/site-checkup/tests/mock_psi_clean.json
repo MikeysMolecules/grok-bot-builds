@@ -1,0 +1,1 @@
+{"_note": "MOCK for local tests only. Invented values.", "lighthouseResult": {"finalUrl": "https://example.com/", "categories": {"accessibility": {"score": 1, "auditRefs": [{"id": "image-alt", "weight": 10}]}}, "audits": {"image-alt": {"score": 1, "scoreDisplayMode": "binary", "title": "ok"}}}}
