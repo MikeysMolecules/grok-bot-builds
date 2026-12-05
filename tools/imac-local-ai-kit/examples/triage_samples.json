@@ -1,0 +1,96 @@
+{
+  "_comment": "EXAMPLE DATA. Invented email snippets and drafts for a dry run. Not real inbox mail.",
+  "created_et": "2026-03-01 12:00:00 PM ET",
+  "note": "EXAMPLE DATA. Phones, PINs, and token-like strings should already be stripped. Baseline hints are labels for agreement scoring only.",
+  "emails": [
+    {
+      "id": "ex-mail-001",
+      "from": "Jordan Lee <jordan@example.com>",
+      "subject": "Can we book a call Tuesday at 2pm?",
+      "body": "Hi, we reviewed the sample pack from Maple Street Soap Co. and want to talk about a first order of 500 units. Tuesday at 2pm ET works if you have a slot. Thanks, Jordan",
+      "received_at": "2026-03-01T13:04:00-05:00",
+      "source_file": "examples/triage_samples.json",
+      "baseline_urgency": "urgent",
+      "baseline_needs_human": true,
+      "baseline_source": "EXAMPLE DATA hint: lead offered a specific call time"
+    },
+    {
+      "id": "ex-mail-002",
+      "from": "Alex Rivera <alex@example.org>",
+      "subject": "Please take us off the list",
+      "body": "Hello, Northriver Bakery already has a supplier. Please take us off the list. Alex Rivera",
+      "received_at": "2026-03-01T10:12:00-05:00",
+      "source_file": "examples/triage_samples.json",
+      "baseline_urgency": "normal",
+      "baseline_needs_human": true,
+      "baseline_source": "EXAMPLE DATA hint: blunt decline from a prospect"
+    },
+    {
+      "id": "ex-mail-003",
+      "from": "Weekly Mix <noreply@example.com>",
+      "subject": "Your weekly industry digest",
+      "body": "Five links you might like this week. This is an automated newsletter. Unsubscribe at the bottom of the page.",
+      "received_at": "2026-03-01T07:00:00-05:00",
+      "source_file": "examples/triage_samples.json",
+      "baseline_urgency": "noise",
+      "baseline_needs_human": false,
+      "baseline_source": "EXAMPLE DATA hint: marketing newsletter"
+    },
+    {
+      "id": "ex-mail-004",
+      "from": "Sam Patel <sam@example.net>",
+      "subject": "Out of office",
+      "body": "I am out of the office until March 8 with limited email access. I will reply when I return.",
+      "received_at": "2026-03-01T09:30:00-05:00",
+      "source_file": "examples/triage_samples.json",
+      "baseline_urgency": "low",
+      "baseline_needs_human": false,
+      "baseline_source": "EXAMPLE DATA hint: automatic out-of-office"
+    },
+    {
+      "id": "ex-mail-005",
+      "from": "Riley Chen <riley@example.com>",
+      "subject": "Invoice question for Harbor Light Dental",
+      "body": "The February invoice shows a duplicate line for $40. Can you check and resend? We will pay as soon as it is corrected.",
+      "received_at": "2026-03-01T15:44:00-05:00",
+      "source_file": "examples/triage_samples.json",
+      "baseline_urgency": "urgent",
+      "baseline_needs_human": true,
+      "baseline_source": "EXAMPLE DATA hint: billing problem"
+    },
+    {
+      "id": "ex-mail-006",
+      "from": "Casey Ng <casey@example.com>",
+      "subject": "Thanks, we will review and follow up next quarter",
+      "body": "Thanks for sending the one-pager. We are set through this quarter and will revisit next quarter if the need comes back.",
+      "received_at": "2026-03-01T11:20:00-05:00",
+      "source_file": "examples/triage_samples.json",
+      "baseline_urgency": "normal",
+      "baseline_needs_human": true,
+      "baseline_source": "EXAMPLE DATA hint: polite deferral, not a hard no"
+    }
+  ],
+  "drafts": [
+    {
+      "id": "ex-draft-001",
+      "draft": "Hi Jordan,\n\nTuesday at 2pm ET works. Here is a calendar link: https://example.com/book/tuesday.\nReply to this email if you need a different time.\n\nThanks,\nYou",
+      "source_file": "examples/triage_samples.json",
+      "baseline_pass_first_gate": "true",
+      "baseline_source": "EXAMPLE DATA hint: clear CTA and link, no slop tells"
+    },
+    {
+      "id": "ex-draft-002",
+      "draft": "Hi Alex,\n\nWe would love to leverage our seamless, groundbreaking synergy to unlock a holistic partnership.\n\nBest,",
+      "source_file": "examples/triage_samples.json",
+      "baseline_pass_first_gate": "false",
+      "baseline_source": "EXAMPLE DATA hint: banned slop tells and missing CTA"
+    },
+    {
+      "id": "ex-draft-003",
+      "draft": "Hi Riley,\n\nThanks for flagging the duplicate $40 line. We will send a corrected invoice today. If anything still looks off, reply to this email.\n\nThanks,\nYou",
+      "source_file": "examples/triage_samples.json",
+      "baseline_pass_first_gate": "true",
+      "baseline_source": "EXAMPLE DATA hint: short billing reply with a CTA"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Slop checker: paste text, see what it flags | Intergalactic Services Unlimited</title>
+<meta name="description" content="Paste a draft and see the same PASS or FAIL, counts, and flagged phrases as the Python slop checker. The text never leaves your browser.">
+<link rel="icon" type="image/png" href="assets/favicon-32.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#tool">Skip to the tool</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="./"><img src="assets/isu-logo-light.png" width="144" height="56" alt="Intergalactic Services Unlimited"></a>
+    <p class="tagline">Free tools</p>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="h1">
+    <div class="wrap">
+      <p class="kicker">Free writing tool</p>
+      <h1 id="h1"><span class="line">Paste text.</span> <span class="line">See what it <span class="accent">flags</span></span></h1>
+      <p class="lede">See the overall PASS or FAIL, the counts, and each flagged phrase. Your text stays in this browser.</p>
+      <div id="tool">
+        <label class="field-label" for="text">Your text</label>
+        <textarea id="text" rows="6" maxlength="100000" spellcheck="true" aria-describedby="limit"></textarea>
+        <div class="actions">
+          <button type="button" class="btn" id="check">Check text</button>
+          <button type="button" class="btn quiet" id="sample">Try a sample</button>
+          <button type="button" class="btn quiet" id="clear">Clear</button>
+        </div>
+        <p class="note" id="limit">Up to 100,000 characters. Nothing is sent or saved.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="results-section" aria-labelledby="results-h">
+    <div class="wrap">
+      <h2 id="results-h">Result</h2>
+      <div id="result" role="status" aria-live="polite">
+        <p class="empty">Paste a draft above and press Check text.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="how-h">
+    <div class="wrap">
+      <h2 id="how-h">How the check works</h2>
+      <p class="lede flush">This page runs the same rules as the Python checker. You get the overall PASS or FAIL, the counts, and every FAIL and FLAG line, in the same order and wording.</p>
+      <details>
+        <summary>What PASS and FAIL mean</summary>
+        <p>PASS means the checker found no FAIL lines. FLAG lines are listed, but they do not fail the run. FAIL means at least one FAIL line was found.</p>
+        <p>The checker only finds patterns it has rules for. A PASS does not mean the writing is good, and a FAIL does not mean a person did not write it.</p>
+      </details>
+      <details>
+        <summary>Test results</summary>
+        <p>The same rules run in Python and in this page. On 30 sample texts and 600 random ones, both give the same result and the same flagged list. See <a href="tests/SCORE_COMPARISON.md">the comparison table</a> and <a href="tests/TEST_FILE_5_samples.md">the 5-sample test file</a>.</p>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap"><p>Intergalactic Services Unlimited. This page runs in your browser and makes no network requests.</p></div>
+</footer>
+<script src="slop_check.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

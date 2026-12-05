@@ -1,0 +1,9 @@
+# Python vs JS comparison
+
+Python = tests/run_py.py (unmodified slop_check.py scan + the same RESULT line as main()/flush()). JS = ../slop_check.js run in node and in headless Google Chrome.
+Compared: overall PASS or FAIL, the exact RESULT line, fail/flag counts, every row (level, rule id, message) in order, and the formatted FAIL/FLAG lines.
+
+Inputs: 630 (30 curated files + 600 seeded random texts).
+Rows compared exactly: 7769.
+Mismatches: **0**
+

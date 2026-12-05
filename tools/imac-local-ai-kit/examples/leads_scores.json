@@ -1,0 +1,27 @@
+{
+  "_comment": "EXAMPLE DATA. Invented scores as if a local model had written them.",
+  "model": "gemma4:26b",
+  "n": 4,
+  "rows": [
+    {
+      "row_id": "a11a11a1-1a11-a11a-11a1-1a11a11a1111",
+      "score": "hot",
+      "basis": "History: asked for a 500-unit sample quote; Replied: yes."
+    },
+    {
+      "row_id": "b22b22b2-2b22-b22b-22b2-2b22b22b2222",
+      "score": "cold",
+      "basis": "History: asked to be taken off the list; Dead lead: yes."
+    },
+    {
+      "row_id": "c33c33c3-3c33-c33c-33c3-3c33c33c3333",
+      "score": "warm",
+      "basis": "History: engaged auto-reply, not a decline."
+    },
+    {
+      "row_id": "d44d44d4-4d44-d44d-44d4-4d44d44d4444",
+      "score": "unscored",
+      "basis": "History: no notes that support a score."
+    }
+  ]
+}

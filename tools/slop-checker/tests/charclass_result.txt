@@ -1,0 +1,5 @@
+node unicode 17.0 python unicode 15.1.0
+\w mismatches: pyOnly 0 jsOnly 9039 [] [ '88f', 'c5c', 'cdc', '1c89', '1c8a' ]
+\s mismatches: pyOnly 0 jsOnly 0 [] []
+re.I letters with mismatches: 0
+jsOnly 9039 of which already assigned in Python's Unicode 15.1: 0 []

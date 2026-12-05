@@ -12,8 +12,9 @@ Nothing in this repo posts, sends or spends on your behalf.
 
 - `bots/` : one folder per bot Michael built or remixed, with a README that covers purpose, how it works, rules and remix credit.
 - `skills/` : generalized skill files you can drop into a Grok Bot skills library.
-- `sops/` : operating rules for a multi bot team (chatter, waste, a local model triage layer).
-- `tools/` : the scripts the bots use as gates: a writing check, an art QA gate, a page render gate, and a logo-on-product placer.
+- `sops/` : 7 SOP files for a multi bot team (chatter, waste, a local model triage layer, email, outreach, team rules, and visibility).
+- `tools/` : 6 tool folders: a writing check, an art QA gate, a page render gate, a logo-on-product placer, a browser slop checker, and a local model kit.
+- `writing/` : the public build log, Parts 1 to 6, with an index.
 - `LICENSE` (MIT) and `NOTICE` (third party credits and MIT notices that must travel with adaptations).
 
 ## Listed Grok Bot templates
@@ -64,11 +65,24 @@ There are 61 skills in [`skills/`](skills/README.md), including:
 - Growth Coach and Remix Producer: the course, safety, Track 2 and session runner skills, with credit lines intact
 - Thinker skills, installed from Liam Fallen's "Install Genius" process and kept in the team's own words
 
-SOPs:
+SOPs. There are 7 files in `sops/`:
 
 - [`sops/bot-to-bot-chatter.md`](sops/bot-to-bot-chatter.md): cut the hops that eat a usage budget. A measured baseline on this team was about 41 percent of usage going to bot to bot messages.
 - [`sops/anti-waste-rules.md`](sops/anti-waste-rules.md): measure before you cut, lean run rules, and the leaks @Mahaximus_ named.
 - [`sops/local-model-triage.md`](sops/local-model-triage.md): a $0 local model layer for inbox urgency and draft pre-gates, with secrets staying on the main box.
+- [`sops/how-email-works.md`](sops/how-email-works.md): who sends what, from where, and how, so a bot does not pick the nearest mailbox.
+- [`sops/outreach-pipeline.md`](sops/outreach-pipeline.md): one path from a found lead to a paced send, with one owner and one gate at each stage.
+- [`sops/team-operating-rules.md`](sops/team-operating-rules.md): the short list of habits that apply to every bot on every job, from approvals to the hours log.
+- [`sops/visibility-philosophy.md`](sops/visibility-philosophy.md): a public operating philosophy for local trades that sells being findable, with the research named at the end.
+
+Two more tools sit next to the four in [`tools/README.md`](tools/README.md):
+
+- [`tools/slop-checker`](tools/slop-checker/README.md): a static page that runs the same writing check as `slop_check.py` in the browser. No server, no network calls, nothing stored.
+- [`tools/imac-local-ai-kit`](tools/imac-local-ai-kit/README.md): scores leads and sorts inbox snippets with a local model on an old iMac, through Ollama. Nothing leaves that machine, and nothing sends, posts or spends.
+
+Writing:
+
+- [`writing/index.md`](writing/index.md): Parts 1 to 6 of the public build log, copied as published on X.
 
 ## How to use a template
 
