@@ -13,7 +13,7 @@ Nothing in this repo posts, sends or spends on your behalf.
 - `bots/` : one folder per bot Michael built or remixed, with a README that covers purpose, how it works, rules and remix credit.
 - `skills/` : generalized skill files you can drop into a Grok Bot skills library.
 - `sops/` : 7 SOP files for a multi bot team (chatter, waste, a local model triage layer, email, outreach, team rules, and visibility).
-- `tools/` : 6 tool folders: a writing check, an art QA gate, a page render gate, a logo-on-product placer, a browser slop checker, and a local model kit.
+- `tools/` : 7 tool folders: a writing check, an art QA gate, a page render gate, a logo-on-product placer, a browser slop checker, a site checkup page, and a local model kit.
 - `writing/` : the public build log, Parts 1 to 6, with an index.
 - `LICENSE` (MIT) and `NOTICE` (third party credits and MIT notices that must travel with adaptations).
 
@@ -75,10 +75,11 @@ SOPs. There are 7 files in `sops/`:
 - [`sops/team-operating-rules.md`](sops/team-operating-rules.md): the short list of habits that apply to every bot on every job, from approvals to the hours log.
 - [`sops/visibility-philosophy.md`](sops/visibility-philosophy.md): a public operating philosophy for local trades that sells being findable, with the research named at the end.
 
-Two more tools sit next to the four in [`tools/README.md`](tools/README.md):
+Three more tools sit next to the four in [`tools/README.md`](tools/README.md):
 
 - [`tools/slop-checker`](tools/slop-checker/README.md): a static page that runs the same writing check as `slop_check.py` in the browser. No server, no network calls, nothing stored.
 - [`tools/imac-local-ai-kit`](tools/imac-local-ai-kit/README.md): scores leads and sorts inbox snippets with a local model on an old iMac, through Ollama. Nothing leaves that machine, and nothing sends, posts or spends.
+- [`tools/site-checkup`](tools/site-checkup/README.md): a static page that checks a web address and runs Google's PageSpeed Insights accessibility scan in the browser, with a link out to PageSpeed if the scan cannot run.
 
 Writing:
 

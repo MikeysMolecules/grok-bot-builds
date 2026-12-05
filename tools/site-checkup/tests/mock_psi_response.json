@@ -1,0 +1,27 @@
+{
+  "_note": "MOCK for local tests only. Shaped like a PageSpeed Insights v5 response. Every value is invented. Not a real scan of any site.",
+  "lighthouseResult": {
+    "finalUrl": "https://example.com/",
+    "categories": { "accessibility": { "score": 0.71, "auditRefs": [
+      {"id": "image-alt", "weight": 10}, {"id": "color-contrast", "weight": 7}, {"id": "label", "weight": 7},
+      {"id": "link-name", "weight": 7}, {"id": "meta-viewport", "weight": 10}, {"id": "heading-order", "weight": 3},
+      {"id": "target-size", "weight": 7}, {"id": "aria-allowed-attr", "weight": 10}, {"id": "html-has-lang", "weight": 7},
+      {"id": "document-title", "weight": 7}, {"id": "some-new-audit", "weight": 3}, {"id": "button-name", "weight": 10}
+    ] } },
+    "audits": {
+      "image-alt": {"score": 0, "scoreDisplayMode": "binary", "title": "Image elements do not have [alt] attributes", "details": {"items": [{}, {}, {}]}},
+      "color-contrast": {"score": 0, "scoreDisplayMode": "binary", "title": "Background and foreground colors do not have a sufficient contrast ratio", "details": {"items": [{}, {}]}},
+      "label": {"score": 0, "scoreDisplayMode": "binary", "title": "Form elements do not have associated labels", "details": {"items": [{}]}},
+      "link-name": {"score": 0, "scoreDisplayMode": "binary", "title": "Links do not have a discernible name", "details": {"items": [{}, {}]}},
+      "meta-viewport": {"score": 0, "scoreDisplayMode": "numeric", "title": "[user-scalable=\"no\"] is used in the <meta name=\"viewport\"> element", "details": {"items": [{}]}},
+      "heading-order": {"score": 0, "scoreDisplayMode": "binary", "title": "Heading elements are not in a sequentially-descending order", "details": {"items": [{}]}},
+      "target-size": {"score": 0, "scoreDisplayMode": "binary", "title": "Touch targets do not have sufficient size or spacing", "details": {"items": [{}, {}, {}, {}]}},
+      "aria-allowed-attr": {"score": 0, "scoreDisplayMode": "binary", "title": "[aria-*] attributes do not match their roles", "details": {"items": [{}]}},
+      "some-new-audit": {"score": 0, "scoreDisplayMode": "binary", "title": "A check this page has no plain words for", "details": {"items": []}},
+      "html-has-lang": {"score": 1, "scoreDisplayMode": "binary", "title": "html has lang"},
+      "document-title": {"score": 1, "scoreDisplayMode": "binary", "title": "Document has a title"},
+      "button-name": {"score": null, "scoreDisplayMode": "notApplicable", "title": "Buttons have an accessible name"},
+      "not-in-accessibility-category": {"score": 0, "scoreDisplayMode": "binary", "title": "Should be ignored"}
+    }
+  }
+}

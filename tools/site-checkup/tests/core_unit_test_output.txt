@@ -1,0 +1,20 @@
+ok - PSI_API_KEY is set in the shipped file
+ok - normalizeUrl adds https and trims
+ok - normalizeUrl keeps http and path
+ok - normalizeUrl rejects empty
+ok - normalizeUrl rejects localhost, IP, no dot
+ok - normalizeUrl rejects non-web schemes
+ok - normalizeUrl rejects junk
+ok - buildInsightsUrl for example.com uses the normalized address
+ok - buildInsightsUrl encodes the exact input it is given
+ok - API URL is mobile, accessibility, and includes a key when the key is set
+ok - localChecks reports https on an https address
+ok - localChecks flags http, not https
+ok - pickIssues ranks by weight, caps at 5, one line per kind
+ok - pickIssues falls back for an unknown audit
+ok - pickIssues on a clean result
+ok - pickIssues on garbage
+ok - explainError 429 says it is Google's limit
+ok - explainError 400
+ok - no copy says the banned word
+19 tests passed

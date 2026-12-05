@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free site checkup: check your address and run Google's accessibility scan | Intergalactic Services Unlimited</title>
+<meta name="description" content="Enter your web address. This page runs Google's PageSpeed Insights accessibility scan here. If the scan cannot run, you get a link to open it in Google PageSpeed Insights. Free, no sign-up.">
+<link rel="icon" type="image/png" href="assets/favicon-32.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#tool">Skip to the checkup</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="./"><img src="assets/isu-logo-light.png" width="144" height="56" alt="Intergalactic Services Unlimited"></a>
+    <p class="tagline">Free site checkup</p>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="h1">
+    <div class="wrap">
+      <p class="kicker">Free site checkup</p>
+      <h1 id="h1"><span class="line">See what a scan</span> <span class="line">finds on <span class="accent">your site</span></span></h1>
+      <p class="lede">Enter your web address. This page checks the address itself, then runs Google's accessibility scan right here. If Google refuses or the check fails, you get a button to open Google's PageSpeed Insights.</p>
+      <form id="tool" novalidate>
+        <label class="field-label" for="url">Your web address</label>
+        <div class="url-row">
+          <input id="url" name="url" type="text" inputmode="url" autocomplete="url" autocapitalize="off" spellcheck="false" placeholder="yourbusiness.com" aria-describedby="privacy">
+          <button type="submit" class="btn" id="run">Run the check</button>
+        </div>
+        <p class="note" id="privacy"><span id="privacy-lead">Your address goes to Google's PageSpeed service to run the scan. Nothing goes to us and nothing is saved. </span><a href="#try" id="try">Try it on example.com</a></p>
+        <div class="scan" id="scan" aria-hidden="true"><span class="scan-dot"></span></div>
+      </form>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="results-h">
+    <div class="wrap">
+      <h2 id="results-h">What we found</h2>
+      <div id="result" role="status" aria-live="polite">
+        <p class="empty">Results show here after you run the check.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="limits-h">
+    <div class="wrap">
+      <h2 id="limits-h">What this page can and cannot do</h2>
+      <p class="lede flush">A browser cannot open someone else's site from this page, so this page cannot read your site itself. Accessibility findings come from Google's PageSpeed Insights API, which runs a Lighthouse lab snapshot of one page as a phone would load it. That scan finds some issues, not all of them. It is not a full audit. It is not legal advice and it does not certify anything.</p>
+      <p class="note">If the check on this page cannot run, the Open in Google PageSpeed Insights button is the fallback, with your address filled in.</p>
+    </div>
+  </section>
+
+  <section class="section close" aria-labelledby="close-h">
+    <div class="wrap">
+      <h2 id="close-h">Want a hand with what it finds?</h2>
+      <p class="lede">A short call can show you which fixes to make first.</p>
+      <p class="sig"><strong>Michael York</strong>, Founder<br>Intergalactic Services Unlimited<br>2005 South Riverside Drive, Edgewater, FL 32141</p>
+      <p class="actions"><a class="btn" id="book" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ1MQYjTFk62qEcAA08a9uCFY0wPzJCDFSfpU7EPctXKLkSE1oyn_SKe9rrSmfN1Su-r_nYkCKFZ" target="_blank" rel="noopener noreferrer">Get 15 minutes with Michael</a></p>
+    </div>
+  </section>
+</main>
+<script src="checkup_core.js"></script>
+<script>
+(function () {
+  "use strict";
+  var C = window.SiteCheckup;
+  var form = document.getElementById("tool");
+  var input = document.getElementById("url");
+  var run = document.getElementById("run");
+  var scan = document.getElementById("scan");
+  var out = document.getElementById("result");
+  var privacy = document.getElementById("privacy");
+  var TIMEOUT_MS = 100000;
+  var busy = false;
+
+  function el(tag, cls, text) {
+    var n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (text !== undefined) n.textContent = text;
+    return n;
+  }
+  function show(nodes) { out.textContent = ""; nodes.forEach(function (n) { out.appendChild(n); }); }
+  function message(text, kind) { return el("p", kind || "empty", text); }
+
+  function setBusy(on) {
+    busy = on;
+    run.disabled = on;
+    scan.classList.toggle("is-running", on);
+  }
+
+  function insightsButton(url) {
+    var a = el("a", "btn", "Open in Google PageSpeed Insights");
+    a.id = "psi";
+    a.href = C.buildInsightsUrl(url);
+    a.target = "_blank";
+    a.rel = "noopener noreferrer";
+    var p = el("p", "actions");
+    p.appendChild(a);
+    return p;
+  }
+
+  function renderLocal(url) {
+    var r = C.localChecks(url);
+    var nodes = [];
+    nodes.push(el("p", "note", "Checked the address " + url + ". This page cannot open the site itself, so it cannot list accessibility issues here."));
+    var ol = el("ol", "issues");
+    r.items.forEach(function (it) {
+      var li = el("li");
+      li.appendChild(el("h3", "issue-title", it.title));
+      li.appendChild(el("p", "issue-why", it.why));
+      ol.appendChild(li);
+    });
+    nodes.push(ol);
+    nodes.push(el("p", "note", "For the accessibility scan, open Google PageSpeed Insights with your address already filled in."));
+    nodes.push(insightsButton(url));
+    show(nodes);
+  }
+
+  function renderApiResult(r, url) {
+    var nodes = [];
+    if (r.score !== null) {
+      var row = el("div", "score-row");
+      var big = el("div", "score", String(r.score));
+      big.appendChild(el("small", "", " / 100"));
+      row.appendChild(big);
+      row.appendChild(el("div", "band", "Automated accessibility score"));
+      nodes.push(row);
+    }
+    nodes.push(el("p", "note", "Scanned: " + url + ". " + r.flaggedChecks + " automated check" + (r.flaggedChecks === 1 ? "" : "s") + " flagged."));
+    if (!r.issues.length) {
+      nodes.push(message("The scan flagged nothing. That does not mean the site has no accessibility problems, because an automated scan finds some issues, not all."));
+    } else {
+      var ol = el("ol", "issues");
+      r.issues.forEach(function (it) {
+        var li = el("li");
+        li.appendChild(el("h3", "issue-title", it.title));
+        li.appendChild(el("p", "issue-why", it.why));
+        if (it.count) li.appendChild(el("p", "issue-meta", "Found in " + it.count + " place" + (it.count === 1 ? "" : "s") + " on this page."));
+        ol.appendChild(li);
+      });
+      nodes.push(ol);
+      if (r.moreCount) nodes.push(el("p", "note", "Plus " + r.moreCount + " more kind" + (r.moreCount === 1 ? "" : "s") + " of issue. This list shows the biggest ones."));
+      nodes.push(el("p", "note", "An automated scan finds some issues, not all."));
+    }
+    nodes.push(insightsButton(url));
+    show(nodes);
+  }
+
+  async function checkApi(url) {
+    setBusy(true);
+    show([message("Checking " + url + ". This can take up to a minute.")]);
+    var ctl = new AbortController();
+    var timer = setTimeout(function () { ctl.abort(); }, TIMEOUT_MS);
+    try {
+      var res = await fetch(C.buildApiUrl(url), { signal: ctl.signal, credentials: "omit", referrerPolicy: "unsafe-url" });
+      var body = null;
+      try { body = await res.json(); } catch (e) { body = null; }
+      if (!res.ok) { show([message(C.explainError(res.status, body), "empty error"), insightsButton(url)]); return; }
+      var r = C.pickIssues(body, 5);
+      if (!r.ok) { show([message("Google sent back a result this page could not read. Try again later.", "empty error"), insightsButton(url)]); return; }
+      renderApiResult(r, url);
+    } catch (e) {
+      var text = e && e.name === "AbortError"
+        ? "The check took too long and was stopped. Try again, or try a different page."
+        : "The check could not reach Google. Check your connection and try again.";
+      show([message(text, "empty error"), insightsButton(url)]);
+    } finally {
+      clearTimeout(timer);
+      setBusy(false);
+    }
+  }
+
+  function check(rawUrl) {
+    if (busy) return;
+    var n = C.normalizeUrl(rawUrl);
+    if (!n.ok) { show([message(n.error, "empty error")]); input.focus(); return; }
+    if (!C.hasApiKey()) { renderLocal(n.url); return; }
+    checkApi(n.url);
+  }
+
+  if (privacy) {
+    var lead = document.getElementById("privacy-lead");
+    if (lead) {
+      if (C.hasApiKey()) {
+        lead.textContent = "Your address goes to Google's PageSpeed service to run the scan. Nothing goes to us and nothing is saved. ";
+      } else {
+        lead.textContent = "This page does not send your address to Google. The PageSpeed button opens Google in a new tab, with your address filled in. Nothing is saved here. ";
+      }
+    }
+  }
+
+  form.addEventListener("submit", function (ev) { ev.preventDefault(); check(input.value); });
+  document.getElementById("try").addEventListener("click", function (ev) {
+    ev.preventDefault();
+    input.value = "https://example.com";
+    check(input.value);
+  });
+})();
+</script>
+</body>
+</html>
