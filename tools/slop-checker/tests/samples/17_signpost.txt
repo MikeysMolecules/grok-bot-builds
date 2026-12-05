@@ -1,0 +1,2 @@
+First, we plan. Then we build and test. Second, we ship. Finally, we measure.
+Key takeaway: ship it. TL;DR: ship it.

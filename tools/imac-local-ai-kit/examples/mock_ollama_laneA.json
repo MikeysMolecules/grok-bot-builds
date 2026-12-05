@@ -1,0 +1,9 @@
+{
+  "model": "gemma4:e2b",
+  "created_at": "2026-03-01T17:00:00.000000Z",
+  "response": "{\"items\": [{\"id\": \"ex-mail-001\", \"urgency\": \"urgent\", \"category\": \"lead_reply\", \"needs_human\": true, \"reason\": \"Asked to book a specific call\"}, {\"id\": \"ex-mail-002\", \"urgency\": \"normal\", \"category\": \"lead_reply\", \"needs_human\": true, \"reason\": \"Asked to be removed\"}, {\"id\": \"ex-mail-003\", \"urgency\": \"noise\", \"category\": \"newsletter\", \"needs_human\": false, \"reason\": \"Automated weekly digest\"}, {\"id\": \"ex-mail-004\", \"urgency\": \"low\", \"category\": \"notification\", \"needs_human\": false, \"reason\": \"Out of office auto-reply\"}, {\"id\": \"ex-mail-005\", \"urgency\": \"urgent\", \"category\": \"billing\", \"needs_human\": true, \"reason\": \"Duplicate invoice line\"}, {\"id\": \"ex-mail-006\", \"urgency\": \"normal\", \"category\": \"lead_reply\", \"needs_human\": true, \"reason\": \"Deferred to next quarter\"}]}",
+  "done": true,
+  "eval_count": 120,
+  "eval_duration": 18000000000,
+  "total_duration": 20000000000
+}

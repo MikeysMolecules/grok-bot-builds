@@ -1,0 +1,9 @@
+{
+  "model": "gemma4:e2b",
+  "created_at": "2026-03-01T17:01:00.000000Z",
+  "response": "{\"items\": [{\"id\": \"ex-draft-001\", \"pass_first_gate\": true, \"hard_fails\": [], \"style_flags\": [], \"summary\": \"Clear time and booking link\"}, {\"id\": \"ex-draft-002\", \"pass_first_gate\": false, \"hard_fails\": [\"banned slop tells\", \"missing CTA\"], \"style_flags\": [], \"summary\": \"Slop phrasing and no ask\"}, {\"id\": \"ex-draft-003\", \"pass_first_gate\": true, \"hard_fails\": [], \"style_flags\": [], \"summary\": \"Corrects invoice and asks to reply\"}]}",
+  "done": true,
+  "eval_count": 80,
+  "eval_duration": 12000000000,
+  "total_duration": 14000000000
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "EXAMPLE DATA. Invented contacts, companies, and addresses. Not real leads.",
+  "exported_at_et": "2026-03-01 09:00:00 ET",
+  "n": 5,
+  "rows": [
+    {
+      "row_id": "a11a11a1-1a11-a11a-11a1-1a11a11a1111",
+      "note_text": "Title: Maple Street Soap Co.\nContact: Jordan Lee, jordan@example.com\nHistory: On 2026-01-12 Jordan emailed asking for a 500-unit sample quote and a 6-week lead time.\nReplied: yes\nStatus: open\nLead for: packaging\n"
+    },
+    {
+      "row_id": "b22b22b2-2b22-b22b-22b2-2b22b22b2222",
+      "note_text": "Title: Northriver Bakery\nContact: Alex Rivera, alex@example.org\nHistory: Alex replied on 2026-02-03: please take us off the list, we already have a supplier.\nReplied: yes\nDead lead: yes\nStatus: closed\n"
+    },
+    {
+      "row_id": "c33c33c3-3c33-c33c-33c3-3c33c33c3333",
+      "note_text": "Title: Cedar and Pine Outfitters\nContact: Sam Patel, sam@example.net\nHistory: Auto-reply received 2026-02-18: out of office until March 1, will read mail on return.\nReplied: yes\nStatus: waiting\n"
+    },
+    {
+      "row_id": "d44d44d4-4d44-d44d-44d4-4d44d44d4444",
+      "note_text": "Title: Harbor Light Dental\nContact: Riley Chen, riley@example.com\nHistory: New row added from a public directory. No notes yet beyond the company name.\nStatus: new\n"
+    },
+    {
+      "row_id": "e55e55e5-5e55-e55e-55e5-5e55e55e5555",
+      "note_text": ""
+    }
+  ]
+}
