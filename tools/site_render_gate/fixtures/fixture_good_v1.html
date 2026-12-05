@@ -1,0 +1,24 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fixture good (synthetic test page, not a real site)</title>
+<style>
+html,body{margin:0;background:#0b1630;color:#f5f7fb;font:17px/1.6 sans-serif;overflow-x:clip}
+header.hero{min-height:560px;padding:80px 24px;position:relative}
+h1{font-size:48px;margin:0}
+a,button,input{font:inherit}
+a{color:#ffb15a} a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #ffb15a;outline-offset:2px}
+main section{padding:60px 24px;color:#c9d3e2}
+footer{padding:40px 24px;background:#070d1c;color:#c9d3e2}
+#glow{position:fixed;left:0;top:0;width:280px;height:280px;border-radius:50%;pointer-events:none;
+ background:radial-gradient(circle,rgba(240,140,46,.35),rgba(240,140,46,0) 70%);transform:translate3d(-9999px,-9999px,0);will-change:transform}
+@media (prefers-reduced-motion:reduce){#glow{display:none}}
+</style></head><body>
+<div id="glow" aria-hidden="true"></div>
+<header class="hero"><h1>Synthetic fixture headline</h1><p>Left aligned body copy for a test page.</p><a href="#form">Book a short call</a></header>
+<main><section><p>Section copy.</p></section>
+<section id="form"><form action="/submit-local-test" method="post"><input name="email" aria-label="Email"><button type="submit">Send</button></form></section></main>
+<footer>Test footer. 100 Example Street, Exampleton, ST 00000</footer>
+<script>
+let tx=-9999,ty=-9999,x=-9999,y=-9999,first=true;
+addEventListener('pointermove',e=>{tx=e.clientX-140;ty=e.clientY-140;if(first){x=tx;y=ty;first=false}},{passive:true});
+(function loop(){x+=(tx-x)*0.35;y+=(ty-y)*0.35;document.getElementById('glow').style.transform=`translate3d(${x}px,${y}px,0)`;requestAnimationFrame(loop)})();
+</script></body></html>

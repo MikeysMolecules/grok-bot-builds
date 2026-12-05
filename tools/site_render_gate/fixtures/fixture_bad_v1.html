@@ -1,0 +1,25 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fixture bad (synthetic test page with planted faults, not a real site)</title>
+<style>
+html,body{margin:0;background:#0b1630;color:#f5f7fb;font:17px/1.6 sans-serif}
+header.hero{min-height:560px;padding:80px 24px;position:relative;overflow:hidden}
+h1{font-size:48px;margin:0}
+a,button,input{font:inherit;outline:none}
+a{color:#ffb15a}
+main section{padding:60px 24px;color:#c9d3e2}
+.lowc{color:#2a3a5c}
+.wide{width:1700px;height:10px;background:#444}
+footer{padding:40px 24px;background:#070d1c;color:#c9d3e2}
+#glow{position:absolute;left:0;top:0;width:600px;height:600px;border-radius:50%;pointer-events:none;
+ background:radial-gradient(circle,rgba(240,140,46,.45),rgba(240,140,46,0) 70%);transform:translate3d(-9999px,-9999px,0)}
+</style></head><body>
+<header class="hero" id="heroBad"><div id="glow"></div><h1>Synthetic bad headline</h1><p>Body copy.</p><a href="#form">Book a short call</a></header>
+<main><section><p class="lowc">Low contrast sentence planted on purpose.</p><div class="wide"></div></section>
+<section id="form"><form id="f"><input name="email" aria-label="Email"><button type="submit">Send</button></form><p id="msg"></p></section></main>
+<footer>Test footer. 200 Example Street #8, Exampleton, ST 00000</footer>
+<script>
+const hero=document.getElementById('heroBad');let tx=0,ty=0,x=0,y=0;
+hero.addEventListener('pointermove',e=>{const r=hero.getBoundingClientRect();tx=e.clientX-r.left-300;ty=e.clientY-r.top-300});
+(function loop(){x+=(tx-x)*0.03;y+=(ty-y)*0.03;document.getElementById('glow').style.transform=`translate3d(${x}px,${y}px,0)`;requestAnimationFrame(loop)})();
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();document.getElementById('msg').textContent='Thanks!'});
+</script></body></html>

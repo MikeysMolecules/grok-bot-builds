@@ -1,0 +1,1 @@
+a small glow follows the pointer across the whole window, footer included
