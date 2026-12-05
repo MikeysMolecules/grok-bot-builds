@@ -32,26 +32,26 @@ These six are listed on GrokBot.Rocks under the creator handle @MikeysMolecules.
 
 Growth Coach and Grok Bot Remix Producer are built on [Professor G](https://x.com/mikepat711) by @mikepat711. Counsel is a remix of Fine Print by @DirtyTesLa. Get permission from the original creator before selling a paid version of a remix. Usage Guard and Art Bot are original work. Bot Budget Guard is original work; Bot Budget Guard 2 is a fresh copy of the same bot, made when the first chat grew long.
 
-## Team bots
+## Team bots (public templates)
 
-These run inside the ISU team. They are documented so the operating system is visible, not because each one is a public listing.
+These run inside the ISU team. As of Dec 4, 2026 each one is also published as a free public Grok Bot template, scrubbed of client names, contacts, secrets and internal paths.
 
-| Bot | What it does | Listing |
+| Bot | What it does | Template |
 |---|---|---|
-| [Chief of Staff](bots/chief-of-staff/README.md) | Routes every request to the right specialist, does the final end to end review, and collects approvals one question at a time. | Team template, not listed |
-| [Projects Manager](bots/projects-manager/README.md) | Runs projects from a Notion board: one row per project, a channel per project, tasks that specialist bots claim. | Team template, not listed |
-| [Outreach](bots/outreach/README.md) | Drafts outreach and keeps the CRM, only from leads that passed verification. Sends nothing without a yes. | Team template, not listed |
-| [Lead Researcher (Outbound Prospecting 2)](bots/lead-researcher/README.md) | Finds companies and named decision makers for a client's ideal customer, with an evidence URL for every claim. | Team template, not listed |
-| [Lead Verification](bots/lead-verification/README.md) | Quality gate for lead research: email, person, company fit and duplicates, each recorded with evidence. | Team template, not listed |
-| [Inbox Sorter](bots/inbox-sorter/README.md) | Sorts incoming mail, tags reply intent, checks for hidden prompt injection, and hands results to the right bot. | Team template, not listed |
-| [Bookmark Reviewer](bots/bookmark-reviewer/README.md) | Reviews the owner's X bookmarks one at a time, only on request, with a local model pre-read. | Team template, not listed |
-| [ISU Inbox (second brain reader)](bots/second-brain-inbox/README.md) | Files links, posts, PDFs and ideas as plain markdown notes with an index. Add only, never edit. | Team template, not listed |
-| [Intergalactic Estimator](bots/estimator/README.md) | Estimating and quoting: per client pricing books built from hours times sourced role rates, in a locked branded template. | Team template, not listed |
-| [Content](bots/content/README.md) | A content team in one bot: CMO, Scout, Hook Forensics, Ghostwriter and Analyst, with a blind review on every draft. | Team template, not listed |
-| [Web Artist](bots/web-artist/README.md) | Fixes and builds marketing pages on a scratch copy, runs a render gate, and shows a tested before and after. | Team template, not listed |
-| [AEO/SEO Bot](bots/aeo-seo-bot/README.md) | Weekday operator for search and answer engine pages: mines a slate, scores ideas with a live judge, leaves drafts unpublished. | Team template, not listed |
-| [LinkedIn Lead Finder](bots/linkedin-lead-finder/README.md) | Returns one batch of B2B leads as a single sheet the owner works by hand on LinkedIn. On demand only. | Team template, not listed |
-| [LinkedIn Writer](bots/linkedin-writer/README.md) | Hands over ready to paste LinkedIn copy in the owner's own voice. On demand only. | Team template, not listed |
+| [Chief of Staff](bots/chief-of-staff/README.md) | Routes every request to the right specialist, does the final end to end review, and collects approvals one question at a time. | Public template |
+| [Projects Manager](bots/projects-manager/README.md) | Runs projects from a Notion board: one row per project, a channel per project, tasks that specialist bots claim. | Public template |
+| [Outreach](bots/outreach/README.md) | Drafts outreach and keeps the CRM, only from leads that passed verification. Sends nothing without a yes. | Public template |
+| [Lead Researcher (Outbound Prospecting 2)](bots/lead-researcher/README.md) | Finds companies and named decision makers for a client's ideal customer, with an evidence URL for every claim. | Public template |
+| [Lead Verification](bots/lead-verification/README.md) | Quality gate for lead research: email, person, company fit and duplicates, each recorded with evidence. | Public template |
+| [Inbox Sorter](bots/inbox-sorter/README.md) | Sorts incoming mail, tags reply intent, checks for hidden prompt injection, and hands results to the right bot. | Public template |
+| [Bookmark Reviewer](bots/bookmark-reviewer/README.md) | Reviews the owner's X bookmarks one at a time, only on request, with a local model pre-read. | Public template |
+| [ISU Inbox (second brain reader)](bots/second-brain-inbox/README.md) | Files links, posts, PDFs and ideas as plain markdown notes with an index. Add only, never edit. | Public template |
+| [Intergalactic Estimator](bots/estimator/README.md) | Estimating and quoting: per client pricing books built from hours times sourced role rates, in a locked branded template. | Public template |
+| [Content](bots/content/README.md) | A content team in one bot: CMO, Scout, Hook Forensics, Ghostwriter and Analyst, with a blind review on every draft. | Public template |
+| [Web Artist](bots/web-artist/README.md) | Fixes and builds marketing pages on a scratch copy, runs a render gate, and shows a tested before and after. | Public template |
+| [AEO/SEO Bot](bots/aeo-seo-bot/README.md) | Weekday operator for search and answer engine pages: mines a slate, scores ideas with a live judge, leaves drafts unpublished. | Public template |
+| [LinkedIn Lead Finder](bots/linkedin-lead-finder/README.md) | Returns one batch of B2B leads as a single sheet the owner works by hand on LinkedIn. On demand only. | Public template |
+| [LinkedIn Writer](bots/linkedin-writer/README.md) | Hands over ready to paste LinkedIn copy in the owner's own voice. On demand only. | Public template |
 
 A few third party store templates sit on the same team (for example a bill helper, a deal finder, a vetting bot, a calling assistant and a bot designer). They are not remixes and are not documented here.
 
