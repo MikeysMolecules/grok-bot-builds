@@ -1,4 +1,11 @@
-const PSI_API_KEY = "AIzaSyDRVeD-FUvuquafj-wbwuPv0X1tid_liL8"; // Referrer-restricted to https://mikeysmolecules.github.io/grok-bot-builds/*. PageSpeed Insights API only.
+// No API key is stored in this file. When this runs in Node, the key is read from the
+// PSI_API_KEY environment variable (kept in the Vault). If PSI_API_KEY is not set, the key
+// stays empty and the PageSpeed request is sent without a key. A browser page cannot read
+// environment variables, so the public page calls PageSpeed without a key; if Google refuses
+// or limits that request, the page shows its Open in Google PageSpeed Insights button.
+const PSI_API_KEY = (typeof process !== "undefined" && process.env && typeof process.env.PSI_API_KEY === "string")
+  ? process.env.PSI_API_KEY.trim()
+  : "";
 
 /* Site checkup core: URL cleanup, local address checks, the PageSpeed Insights link,
  * and (only when PSI_API_KEY is set) the Google PageSpeed Insights v5 request plus the plain-word issue list.
