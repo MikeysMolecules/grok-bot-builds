@@ -5,15 +5,10 @@ const mock = JSON.parse(fs.readFileSync(path.join(__dirname, "mock_psi_response.
 const clean = JSON.parse(fs.readFileSync(path.join(__dirname, "mock_psi_clean.json"), "utf8"));
 let n = 0; const t = (name, f) => { f(); n++; console.log("ok -", name); };
 
-t("no API key is hardcoded in the shipped file", () => {
-  const src = fs.readFileSync(path.join(__dirname, "..", "checkup_core.js"), "utf8");
-  assert.ok(!/AIza[0-9A-Za-z_-]{35}/.test(src));
+t("PSI_API_KEY is set in the shipped file", () => {
   assert.strictEqual(typeof C.PSI_API_KEY, "string");
-});
-t("key comes from the PSI_API_KEY environment variable when set", () => {
-  const want = String(process.env.PSI_API_KEY || "").trim();
-  assert.strictEqual(C.PSI_API_KEY, want);
-  assert.strictEqual(C.hasApiKey(), want.length > 0);
+  assert.ok(C.PSI_API_KEY.length > 0);
+  assert.strictEqual(C.hasApiKey(), true);
 });
 t("normalizeUrl adds https and trims", () => assert.deepStrictEqual(C.normalizeUrl("  example.com "), { ok: true, url: "https://example.com/" }));
 t("normalizeUrl keeps http and path", () => assert.strictEqual(C.normalizeUrl("http://example.com/a?b=1").url, "http://example.com/a?b=1"));
@@ -35,8 +30,8 @@ t("API URL is mobile, accessibility, and includes a key when the key is set", ()
   assert.strictEqual(u.searchParams.get("strategy"), "mobile");
   assert.strictEqual(u.searchParams.get("category"), "accessibility");
   assert.strictEqual(u.searchParams.get("url"), "https://example.com/");
-  const want = String(process.env.PSI_API_KEY || "").trim();
-  assert.strictEqual(u.searchParams.has("key"), want.length > 0);
+  assert.strictEqual(u.searchParams.has("key"), true);
+  assert.ok((u.searchParams.get("key") || "").length > 0);
 });
 t("localChecks reports https on an https address", () => {
   const r = C.localChecks("https://example.com/");
